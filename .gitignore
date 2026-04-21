@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+node_modules/
+*.db
+*.sqlite3
+
+# ML files
+*.pt
+*.pth
+*.h5
+data/
+datasets/

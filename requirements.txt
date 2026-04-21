@@ -1,0 +1,10 @@
+torch==2.5.0
+torchvision==0.20.0
+timm
+albumentations
+opencv-python
+matplotlib
+tqdm
+Pillow
+numpy
+streamlit
